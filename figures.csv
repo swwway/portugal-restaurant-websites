@@ -1,27 +1,26 @@
 key,what,count,share_percent,share_of
 places,"Named restaurants and cafés in Portugal on OpenStreetMap",30981,,
 listed,"… of them with a web address",2998,9.7,places
-left_out,"Addresses left out: a social network, a listing, or not a web address",673,,
-sites,"Different websites checked",2029,,
-open,"Open as a site of their own",1411,69.5,sites
-do_not_open,"Do not open: an error, an empty page or no answer",415,20.5,sites
-no_domain,"… of them the domain itself no longer exists (NXDOMAIN)",218,10.7,sites
-stand_in,"Show only a stand-in page: coming soon, maintenance, hosting notice, domain for sale",100,4.9,sites
-someone_else,"Show a page that has nothing to do with the restaurant or café",74,3.6,sites
-casino_or_betting,"… of them a page for online casinos or betting",40,2.0,sites
+left_out,"Addresses left out: a social network, a listing, a booking or menu service, or not a web address",700,,
+sites,"Different websites checked",2006,,
+open,"Open as a site of their own",1380,68.8,sites
+do_not_open,"Do not open: an error, an empty page or no answer",415,20.7,sites
+no_domain,"… of them the domain itself no longer exists (NXDOMAIN)",218,10.9,sites
+stand_in,"Show only a stand-in page: coming soon, maintenance, hosting notice, domain for sale",101,5.0,sites
+someone_else,"Show someone else's page: a blog, another business, a casino",81,4.0,sites
+casino_or_betting,"… of them a page for online casinos or betting",41,2.0,sites
 refused,"Did not let the script in, state unknown",29,1.4,sites
 casino_links,"Still the place's own site, with links or text about casinos on it (at least)",13,0.9,open
-phone,"Phone in text",1160,82.2,open
-address,"Address in text",1154,81.8,open
-hours,"Opening hours in text",851,60.3,open
-basics,"Phone, address and opening hours, all three",740,52.4,open
-menu_text,"Menu with prices in text",340,24.1,open
-menu_pdf,"Menu in a PDF",270,19.1,open
-menu_picture,"Menu as a picture",95,6.7,open
-english,"An English version",787,55.8,open
-complaints_book,"Livro de Reclamações on the home page",695,49.3,open
-almost_empty,"200 characters of text or fewer before scripts run",92,6.5,open
-markup,"Restaurant or café structured data",330,23.4,open
-blocks_oai_searchbot,"robots.txt closes the site to OAI-SearchBot (ChatGPT search)",6,0.4,open
-blocks_gptbot,"robots.txt closes the site to GPTBot",43,3.0,open
-everything,"Phone, address, hours and a menu with prices in text, and open to ChatGPT search",211,10.4,sites
+phone,"Phone in text",1203,87.2,open
+address,"Address in text",1244,90.1,open
+hours,"Opening hours in text",975,70.7,open
+basics,"Phone, address and opening hours, all three",895,64.9,open
+menu_text,"Menu with prices in text",383,27.8,open
+menu_pdf,"Menu, or part of it, only in a PDF",336,24.3,open
+english,"An English version",767,55.6,open
+complaints_book,"Livro de Reclamações on the home page",689,49.9,open
+almost_empty,"200 characters of text or fewer before scripts run",88,6.4,open
+markup,"Restaurant or café structured data",324,23.5,open
+blocks_oai_searchbot,"robots.txt closes the site to OAI-SearchBot (ChatGPT search)",5,0.4,open
+blocks_gptbot,"robots.txt closes the site to GPTBot",38,2.8,open
+everything,"Phone, address, hours and a menu with prices in text, and open to ChatGPT search",282,14.1,sites
